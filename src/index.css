@@ -1,3 +1,15 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-sitebg text-sitetext antialiased;
+}
+
+* {
+  @apply selection:bg-accent2/50 selection:text-heading;
+}

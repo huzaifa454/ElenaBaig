@@ -22,7 +22,7 @@ export default function About() {
         initial={{ scaleX: 0 }}
         whileInView={{ scaleX: 1 }}
         transition={{ duration: 0.6 }}
-        className="w-32 h-1 mx-auto mb-8 bg-gradient-to-r from-accentbrown to-heading rounded-full"
+        className="w-32 h-1 mx-auto mb-8 bg-gradient-to-r from-accent1 to-accent2 rounded-full"
       ></motion.div>
 
       {/* Paragraph */}
@@ -45,9 +45,7 @@ export default function About() {
           <img
         src="/asset/elena.jpeg"
         alt="Elena Creatives"
-        className="mx-auto w-60 h-60 object-cover rounded-full 
-           border-4 border-accentbrown shadow-lg 
-           transition-transform duration-300 hover:scale-105"
+        className="mx-auto w-60 h-60 object-cover rounded-full border-4 border-accent2 shadow-lg transition-transform duration-300 hover:scale-105"
       />
 
       </motion.div>
@@ -63,7 +61,7 @@ export default function About() {
           href="https://www.instagram.com/elena.baig_aut.des?igsh=cmtjdnRsMGxpZDNq"
           target="_blank"
           rel="noreferrer"
-          className="w-12 h-12 flex items-center justify-center rounded-full border border-accentbrown text-accentbrown text-2xl hover:scale-110 hover:bg-gradient-to-r hover:from-accentbrown hover:to-heading hover:text-white transition-all duration-300  hover:shadow-lg hover:shadow-accentbrown/30">
+          className="w-12 h-12 flex items-center justify-center rounded-full border border-accent2 text-accent2 text-2xl hover:scale-110 hover:bg-gradient-to-r hover:from-accent1 hover:to-accent2 hover:text-white transition-all duration-300 hover:shadow-lg hover:shadow-accent2/30">
           <FaInstagram />
         </a>
       </motion.div>

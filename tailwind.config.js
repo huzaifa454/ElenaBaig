@@ -11,14 +11,14 @@ export default {
         heading: ["Oswald", "sans-serif"],
       },
       colors: {
-        sitebg: '#E6E6FA', // light lavender
-        sitebg2: '#FFD1DC', // blush pink
-        sitebg3: '#B0E0FF', // powder blue
-        sitetext: '#232946', // charcoal/navy
-        heading: '#232946', // charcoal/navy
-        accent1: '#FFDAB9', // peach
-        accent2: '#A3F7BF', // mint
-        accent3: '#FFFACD', // soft yellow
+        sitebg: '#FFF1EF', // pale peach
+        sitebg2: '#FFD9DD', // blush pink
+        sitebg3: '#FFE5DA', // soft coral
+        sitetext: '#5E2741', // deep plum
+        heading: '#9D214B', // rich rose
+        accent1: '#FFB4C3', // warm pink
+        accent2: '#FF9C87', // peach
+        accent3: '#FFD3B6', // light apricot
       },
       animation: {
         'spin-slow': 'spin 20s linear infinite',

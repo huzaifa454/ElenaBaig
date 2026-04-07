@@ -7,8 +7,8 @@ export default function Hero() {
     <section className="relative flex flex-col justify-center items-center text-center h-screen bg-sitebg text-sitetext overflow-hidden cursor-default">
       {/* Animated gradient glow background */}
       <div className="absolute inset-0 -z-10">
-        <div className="w-[800px] h-[800px] bg-red-600/20 rounded-full blur-3xl animate-pulse absolute top-[-200px] left-[-200px]" />
-        <div className="w-[600px] h-[600px] bg-purple-600/20 rounded-full blur-3xl animate-pulse absolute bottom-[-150px] right-[-150px]" />
+        <div className="w-[800px] h-[800px] bg-accent2/20 rounded-full blur-3xl animate-pulse absolute top-[-200px] left-[-200px]" />
+        <div className="w-[600px] h-[600px] bg-accent1/20 rounded-full blur-3xl animate-pulse absolute bottom-[-150px] right-[-150px]" />
       </div>
 
       {/* Animated Main heading */}
@@ -41,7 +41,7 @@ export default function Hero() {
           to="work"
           smooth={true}
           duration={500}
-          className="mt-8 px-8 py-3 border border-sitebg3 text-accentbrown rounded-lg hover:bg-gradient-to-r hover:from-accentbrown hover:to-heading hover:text-white transition-all duration-300 cursor-pointer inline-block"
+          className="mt-8 px-8 py-3 border border-accent2 text-heading rounded-full hover:bg-gradient-to-r hover:from-accent1 hover:to-accent2 hover:text-white transition-all duration-300 cursor-pointer inline-block"
         >
           View My Work
         </Link>
@@ -58,10 +58,7 @@ export default function Hero() {
           href="https://www.instagram.com/elena.baig_aut.des?igsh=cmtjdnRsMGxpZDNq"
           target="_blank"
           rel="noreferrer"
-          className="w-12 h-12 flex items-center justify-center rounded-full 
-            border border-sitebg3 text-accentbrown text-2xl 
-            hover:scale-110 hover:bg-gradient-to-r hover:from-accentbrown hover:to-heading hover:text-white 
-            transition-all duration-300 hover:shadow-lg hover:shadow-accentbrown/30"
+          className="w-12 h-12 flex items-center justify-center rounded-full border border-accent2 text-accent2 text-2xl hover:scale-110 hover:bg-gradient-to-r hover:from-accent1 hover:to-accent2 hover:text-white transition-all duration-300 hover:shadow-lg hover:shadow-accent2/30"
         >
           <FaInstagram />
         </a>
